@@ -1,4 +1,4 @@
-This is being based on [this Polygon post](https://www.polygon.com/videos/2019/9/9/20849172/unraveled-how-to-calculate-pet-hp-hit-points) and the accompanying video.
+This is being based on [this Polygon post](https://www.polygon.com/videos/2019/9/9/20849172/unraveled-how-to-calculate-pet-hp-hit-points) and the [accompanying video](https://www.youtube.com/watch?v=9Jcxc-ddWKI).
 
 Formula: `HP = b + (u * m)`
 
